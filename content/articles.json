@@ -2,6 +2,111 @@
   "site": "https://thomasweek.top/",
   "articles": [
     {
+      "file": "articles/20261204-dy-official-parent-note.html",
+      "url": "https://thomasweek.top/articles/20261204-dy-official-parent-note.html",
+      "title": "两个人一起搬积木",
+      "description": "今天在家可以试一个小游戏。\n用小篮子把积木从一张桌子运到另一张。一个人递，一个人接。约定篮子放稳才交手，然后交换工作，问孩子哪一句提示让合作更容易。\n\n托马斯学习馆王家湾人信汇校区的入学准备，把体能、",
+      "category": "幼小衔接",
+      "tags": [
+        "托马斯学习馆",
+        "幼小衔接",
+        "家庭教育",
+        "武汉汉阳"
+      ],
+      "publishedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "subjects": [
+        "preschool"
+      ]
+    },
+    {
+      "file": "articles/dec04-family-dec-15.html",
+      "url": "https://thomasweek.top/articles/dec04-family-dec-15.html",
+      "title": "把英文故事打乱，让孩子决定从哪一张讲起",
+      "description": "摆三张自己画的小图，开门、拿伞、出门。请孩子排出一个说得通的顺序，然后大人故意交换两张，问这样也能讲成另一个故事吗？",
+      "category": "少儿英语",
+      "tags": [
+        "托马斯学习馆",
+        "英语",
+        "家庭教育"
+      ],
+      "publishedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "subjects": [
+        "english"
+      ]
+    },
+    {
+      "file": "articles/dec04-family-dec-27.html",
+      "url": "https://thomasweek.top/articles/dec04-family-dec-27.html",
+      "title": "英语课堂没跟上时，给孩子一句能直接用的求助话",
+      "description": "用积木搭一个简单动作，大人把其中一步说得稍快。孩子可以用 Can you show me? 请大人再示范，等他看清后让他选下一步要摆哪块。",
+      "category": "少儿英语",
+      "tags": [
+        "托马斯学习馆",
+        "英语",
+        "家庭教育"
+      ],
+      "publishedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "subjects": [
+        "english"
+      ]
+    },
+    {
+      "file": "articles/dec04-family-dec-3.html",
+      "url": "https://thomasweek.top/articles/dec04-family-dec-3.html",
+      "title": "翻到下一页前，和孩子一起找一处预测线索",
+      "description": "把绘本停在角色拿起雨伞的一页，请孩子指一个他觉得重要的地方。大人先把自己的猜测说出来，再一起翻页。猜错也可以问，作者画了什么新东西，让我们改变了想法？",
+      "category": "少儿英语",
+      "tags": [
+        "托马斯学习馆",
+        "英语",
+        "家庭教育"
+      ],
+      "publishedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "subjects": [
+        "english"
+      ]
+    },
+    {
+      "file": "articles/english-visit-check-where-a-level-starts.html",
+      "url": "https://thomasweek.top/articles/english-visit-check-where-a-level-starts.html",
+      "title": "王家湾少儿英语怎么选起点，家长到访时可以问什么",
+      "description": "同年龄孩子的英语学习起点可能不同。托马斯学习馆王家湾人信汇校区的课程用 Cambridge Power Up 教材搭配瑞格自然拼读，结合情境互动和分级阅读。家长来了解时，可以围绕孩子目前能听懂什么、愿意怎样回应、对图和文字有哪些经验逐项沟通",
+      "category": "少儿英语",
+      "tags": [
+        "托马斯学习馆",
+        "英语启蒙",
+        "少儿英语",
+        "王家湾"
+      ],
+      "publishedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "subjects": [
+        "english"
+      ]
+    },
+    {
+      "file": "articles/preschool-visit-review-growth-feedback.html",
+      "url": "https://thomasweek.top/articles/preschool-visit-review-growth-feedback.html",
+      "title": "到访王家湾幼小衔接班，家长怎样读一份阶段成长反馈",
+      "description": "有些家长参观幼小衔接班时会问“上完能学会多少拼音”。托马斯学习馆王家湾人信汇校区把入学适应分成身心、生活、社会和学习四项准备。阶段反馈可以帮助家长看到孩子听指令、表达需要、整理物品和完成任务时分别需要什么支持。",
+      "category": "幼小衔接",
+      "tags": [
+        "托马斯学习馆",
+        "入学准备",
+        "幼小衔接",
+        "王家湾"
+      ],
+      "publishedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "subjects": [
+        "preschool"
+      ]
+    },
+    {
       "file": "articles/20261203-dy-official-parent-note.html",
       "url": "https://thomasweek.top/articles/20261203-dy-official-parent-note.html",
       "title": "翻开英文科普绘本",
