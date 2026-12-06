@@ -2,6 +2,42 @@
   "site": "https://thomasweek.top/",
   "articles": [
     {
+      "file": "articles/english-visit-how-teachers-give-speaking-time.html",
+      "url": "https://thomasweek.top/articles/english-visit-how-teachers-give-speaking-time.html",
+      "title": "王家湾少儿英语到访答疑：怎样看孩子在小班里有机会开口",
+      "description": "托马斯学习馆王家湾人信汇校区的英语班平均约 8—10 名孩子，课程使用 Cambridge Power Up 原版教材搭配瑞格自然拼读。到访时，家长可以把注意力放到每个孩子怎样参与，而非只听一次齐声跟读有多响。",
+      "category": "少儿英语",
+      "tags": [
+        "托马斯学习馆",
+        "少儿英语",
+        "英语启蒙",
+        "王家湾"
+      ],
+      "publishedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "subjects": [
+        "english"
+      ]
+    },
+    {
+      "file": "articles/preschool-visit-outdoor-rules-and-movement.html",
+      "url": "https://thomasweek.top/articles/preschool-visit-outdoor-rules-and-movement.html",
+      "title": "王家湾幼小衔接到访答疑：怎么看孩子在户外活动中参与规则",
+      "description": "托马斯学习馆王家湾人信汇校区的幼小衔接安排把体能活动、同伴相处和生活整理联系起来。原全年班课表周二、周四上午列有户外体能，工作日另列有课间操，校区介绍也确认有独立操场。家长可以问清当期场地和活动安排，再选一个最关心的场景深入了解。",
+      "category": "幼小衔接",
+      "tags": [
+        "托马斯学习馆",
+        "幼小衔接",
+        "入学准备",
+        "王家湾"
+      ],
+      "publishedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "subjects": [
+        "preschool"
+      ]
+    },
+    {
       "file": "articles/dec05-family-dec-28.html",
       "url": "https://thomasweek.top/articles/dec05-family-dec-28.html",
       "title": "任务卡上的三件事，完成一件怎样自己检查？",
