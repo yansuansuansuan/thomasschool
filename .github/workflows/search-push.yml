@@ -1,0 +1,46 @@
+name: Search engine URL submission
+on:
+  schedule:
+    - cron: '17 19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'sitemap.xml'
+      - 'scripts/search-push.mjs'
+      - '.github/workflows/search-push.yml'
+      - 'd756a8e4c13f49b1b08572cc91a63e2f.txt'
+permissions:
+  contents: read
+concurrency:
+  group: search-engine-push-main
+  cancel-in-progress: false
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Restore submission history
+        uses: actions/cache/restore@v4
+        with:
+          path: .seo-push-state
+          key: seo-push-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            seo-push-v1-
+      - name: Validate current site
+        run: node scripts/check-site.mjs
+      - name: Notify Baidu and IndexNow
+        env:
+          BAIDU_PUSH_API: ${{ secrets.BAIDU_PUSH_API }}
+        run: node scripts/search-push.mjs
+      - name: Save submission history
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .seo-push-state
+          key: seo-push-v1-${{ github.run_id }}-${{ github.run_attempt }}
