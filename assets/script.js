@@ -114,3 +114,12 @@
 
   onScroll();
 })();
+
+/* 同源统计设置；第三方统计仅在访客选择同意后加载。 */
+(function () {
+  if (location.origin !== 'https://thomasweek.top') return;
+  var script=document.createElement('script');
+  script.src='/assets/analytics.js?v=1';
+  script.async=true;
+  document.head.appendChild(script);
+})();

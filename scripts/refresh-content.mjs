@@ -40,7 +40,7 @@ index=index.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/,
 });
 write('articles.html',index);
 write('content/articles.json',JSON.stringify({site:base,articles},null,2)+'\n');
-const rootFiles=fs.readdirSync(root).filter(f=>f.endsWith('.html')&&f!=='404.html');
+const rootFiles=fs.readdirSync(root).filter(f=>f.endsWith('.html')&&f!=='404.html'&&/<link\b[^>]*rel=["']canonical["']/i.test(read(f)));
 const previousPages=readJson('content/site-pages.json',{pages:[]});
 const sitePages=[...rootFiles,...articles.map(a=>a.file)].map(file=>({file,title:read(file).match(/<title>([\s\S]*?)<\/title>/)?.[1],updatedAt:articles.find(a=>a.file===file)?.updatedAt.slice(0,10)||previousPages.pages.find(p=>p.file===file)?.updatedAt||today}));
 write('content/site-pages.json',JSON.stringify({site:base,pages:sitePages},null,2)+'\n');

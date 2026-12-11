@@ -40,6 +40,8 @@ for (const pageUrl of urls) {
     continue;
   }
   const html = read(file);
+  assert(/<script\b[^>]*src=["'](?:\.\.\/|\/)?assets\/script\.js(?:\?[^"']*)?["']/i.test(html), file + ' missing shared interaction/analytics loader');
+  assert(!/hm\.baidu\.com\/hm\.js/i.test(html), file + ' contains ungated Baidu analytics script');
   assert(/<html\b[^>]*\blang=["']zh-CN["']/i.test(html), file + ' missing zh-CN language');
   assert(/<title>[^<]+<\/title>/i.test(html), file + ' missing page title');
   const desc = tagList(html, 'meta').find(tag => getAttr(tag, 'name')?.toLowerCase() === 'description');
@@ -76,3 +78,5 @@ if (errors.length) {
   console.log('Website audit passed: ' + urls.length + ' pages; ' + checkedLinks +
     ' internal references; ' + checkedStructuredData + ' structured-data blocks.');
 }
+
+await import('./check-analytics.mjs');
