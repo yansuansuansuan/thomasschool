@@ -69,12 +69,27 @@ async function baidu(){
   if(!raw){fail('Baidu: BAIDU_PUSH_API repository secret is missing.');return;}
   let endpoint;
   try {
-    endpoint=new URL(raw);
-    if(!['http:','https:'].includes(endpoint.protocol)||endpoint.hostname!=='data.zz.baidu.com'||endpoint.port||endpoint.pathname!=='/urls'||endpoint.username||endpoint.password||!endpoint.searchParams.get('token'))throw Error();
-    const site=new URL(endpoint.searchParams.get('site'));
-    if(site.hostname!==host||!['https:','http:'].includes(site.protocol))throw Error();
+    // Accept either the copied API address, a copied command containing it,
+    // or just the token. Never log the secret or request URL.
+    const clean=raw.replace(/&amp;/gi,'&').replace(/^\s*["'‘’“”]+|["'‘’“”]+\s*$/g,'').trim();
+    const found=clean.match(/https?:\/\/data\.zz\.baidu\.com\/urls\?[^\s"'‘’“”<>]+/i);
+    if(found){
+      endpoint=new URL(found[0]);
+      if(endpoint.hostname!=='data.zz.baidu.com'||endpoint.port||endpoint.pathname!=='/urls'||endpoint.username||endpoint.password)throw Error('address');
+      const siteRaw=(endpoint.searchParams.get('site')||'').trim();
+      if(!siteRaw)throw Error('site');
+      const site=new URL(/^https?:\/\//i.test(siteRaw)?siteRaw:'https://'+siteRaw);
+      if(site.hostname!==host||!['https:','http:'].includes(site.protocol))throw Error('site');
+    }else if(/^[a-zA-Z0-9_-]{8,128}$/.test(clean)){
+      endpoint=new URL('https://data.zz.baidu.com/urls');
+      endpoint.searchParams.set('site',origin.slice(0,-1));
+      endpoint.searchParams.set('token',clean);
+    }else throw Error('format');
+    if(!/^[a-zA-Z0-9_-]{8,128}$/.test((endpoint.searchParams.get('token')||'').trim()))throw Error('token');
+    endpoint.searchParams.set('token',endpoint.searchParams.get('token').trim());
     endpoint.protocol='https:';
-  }catch{fail('Baidu: invalid API address. Check the repository secret.');return;}
+    console.log('Baidu: secret format accepted (credentials not displayed).');
+  }catch(e){const reason=['address','site','format','token'].includes(e.message)?e.message:'format';fail('Baidu: invalid secret ('+reason+'). Use the complete API address or token for thomasweek.top.');return;}
   const queue=valid.filter(u=>state.baidu[u]!==pages[u]).sort(prioritySort);
   let accepted=0, inspected=0;
   if(state.dailyCount>=dailyLimit){console.log('Baidu: local daily limit reached; no repeated submission.');return;}
