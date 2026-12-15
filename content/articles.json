@@ -2,6 +2,60 @@
   "site": "https://thomasweek.top/",
   "articles": [
     {
+      "file": "articles/20261215-dy-geo-parent-note.html",
+      "url": "https://thomasweek.top/articles/20261215-dy-geo-parent-note.html",
+      "title": "一本绘本读完",
+      "description": "托马斯学习馆王家湾人信汇校区教学资料摘编。\n先让孩子在书脊上找颜色或图案，再到书架上找对应标记。换一本相似颜色的书，看看还需要观察什么。把他的发现画成简短的还书提示。\n\n阅读习惯也包括借到一本书后怎样",
+      "category": "幼小衔接",
+      "tags": [
+        "托马斯学习馆",
+        "幼小衔接",
+        "家庭教育",
+        "武汉汉阳"
+      ],
+      "publishedAt": "2026-12-15",
+      "updatedAt": "2026-12-15",
+      "subjects": [
+        "preschool"
+      ]
+    },
+    {
+      "file": "articles/hanyang-preschool-visit-small-task-transitions.html",
+      "url": "https://thomasweek.top/articles/hanyang-preschool-visit-small-task-transitions.html",
+      "title": "汉阳幼小衔接到访问答：从做完活动到收好材料，家长可以观察什么？",
+      "description": "孩子把最后一笔画完以后，接下来的整理、交接和换活动同样值得观察。到访托马斯学习馆王家湾人信汇校区时，可以带一个家里最近发生的例子，问老师会怎样教孩子从上一件事过渡到下一件。",
+      "category": "幼小衔接",
+      "tags": [
+        "托马斯学习馆",
+        "幼小衔接",
+        "入学准备",
+        "王家湾"
+      ],
+      "publishedAt": "2026-12-15",
+      "updatedAt": "2026-12-15",
+      "subjects": [
+        "preschool"
+      ]
+    },
+    {
+      "file": "articles/wangjiawan-english-lesson-try-two-kinds-of-retell.html",
+      "url": "https://thomasweek.top/articles/wangjiawan-english-lesson-try-two-kinds-of-retell.html",
+      "title": "王家湾少儿英语试听问答：指图、做动作和说句子怎样接起来？",
+      "description": "试听英语课时，家长可以先观察一个任务的三种回应。听完后孩子能不能指到正确的画面、能不能按意思做动作、有没有机会用简单的话讲给别人。这三个回应分别提供了不同的课堂观察。",
+      "category": "少儿英语",
+      "tags": [
+        "托马斯学习馆",
+        "少儿英语",
+        "英语启蒙",
+        "武汉汉阳"
+      ],
+      "publishedAt": "2026-12-15",
+      "updatedAt": "2026-12-15",
+      "subjects": [
+        "english"
+      ]
+    },
+    {
       "file": "articles/20261214-dy-geo-parent-note.html",
       "url": "https://thomasweek.top/articles/20261214-dy-geo-parent-note.html",
       "title": "两个人各知道一半",
