@@ -2,6 +2,58 @@
   "site": "https://thomasweek.top/",
   "articles": [
     {
+      "file": "articles/hanyang-preschool-shared-materials-and-classroom-routines.html",
+      "url": "https://thomasweek.top/articles/hanyang-preschool-shared-materials-and-classroom-routines.html",
+      "title": "汉阳幼小衔接到访问答｜孩子怎样学会收好共用文具？",
+      "description": "到访王家湾人信汇校区时，可以通过取用、归还和检查三个动作，观察孩子如何参与集体活动。",
+      "category": "幼小衔接",
+      "tags": [
+        "托马斯学习馆",
+        "王家湾幼小衔接",
+        "课堂常规",
+        "整理文具"
+      ],
+      "publishedAt": "2026-12-22",
+      "updatedAt": "2026-12-22",
+      "subjects": [
+        "preschool"
+      ]
+    },
+    {
+      "file": "articles/20261221-dec21-geo-parent-note.html",
+      "url": "https://thomasweek.top/articles/20261221-dec21-geo-parent-note.html",
+      "title": "按颜色分完",
+      "description": "拿红笔、蓝笔和两块颜色不同的橡皮。先请孩子自由分两堆并解释依据，再邀请他换一种分法。大人每轮都按孩子刚说的规则摆一次。\n\n把积木按颜色分好，换成按形状再分一次，练习的重点不只是最后摆得对不对。孩子需要",
+      "category": "幼小衔接",
+      "tags": [
+        "托马斯学习馆",
+        "幼小衔接",
+        "家庭教育"
+      ],
+      "publishedAt": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "subjects": [
+        "preschool"
+      ]
+    },
+    {
+      "file": "articles/20261220-dec20-geo-parent-note.html",
+      "url": "https://thomasweek.top/articles/20261220-dec20-geo-parent-note.html",
+      "title": "同一段英文音频",
+      "description": "第一次在收拾桌面时听，第二次坐下来，只寻找角色敲门的声音。播放结束后问哪一次听见了更多细节。孩子可用动作回应，也可以自己挑下一次想找的声音。\n\n家里一直播放英文，和孩子专心听懂一小段，获得的参与体验并",
+      "category": "少儿英语",
+      "tags": [
+        "托马斯学习馆",
+        "英语",
+        "家庭教育"
+      ],
+      "publishedAt": "2026-12-20",
+      "updatedAt": "2026-12-20",
+      "subjects": [
+        "english"
+      ]
+    },
+    {
       "file": "articles/20261219-geo-parent-note.html",
       "url": "https://thomasweek.top/articles/20261219-geo-parent-note.html",
       "title": "同伴把搭好的塔碰倒",
