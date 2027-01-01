@@ -2,6 +2,60 @@
   "site": "https://thomasweek.top/",
   "articles": [
     {
+      "file": "articles/20270101-jan01-official-dy-parent-note.html",
+      "url": "https://thomasweek.top/articles/20270101-jan01-official-dy-parent-note.html",
+      "title": "换了搭档，先把刚才的办法说一遍",
+      "description": "在家可以和孩子各画一张简单路线图，先一起走一遍，再换一位家人来做搭档。让孩子说说走到哪里要停、用哪一个标记找方向。听的人只按收到的提示行动，走完以后一起看看哪句话比较清楚。\n托马斯学习馆王家湾人信汇校",
+      "category": "幼小衔接",
+      "tags": [
+        "托马斯学习馆",
+        "幼小衔接",
+        "入学准备",
+        "亲子练习"
+      ],
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "subjects": [
+        "preschool"
+      ]
+    },
+    {
+      "file": "articles/wangjiawan-preschool-observe-how-a-child-takes-turns-with-materials.html",
+      "url": "https://thomasweek.top/articles/wangjiawan-preschool-observe-how-a-child-takes-turns-with-materials.html",
+      "title": "王家湾幼小衔接到访问答｜怎样观察孩子借用和归还物品？",
+      "description": "用一次借用、使用和归还的过程，观察孩子的规则意识、求助表达和自我检查。",
+      "category": "幼小衔接",
+      "tags": [
+        "托马斯学习馆",
+        "幼小衔接",
+        "王家湾",
+        "课堂常规"
+      ],
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "subjects": [
+        "preschool"
+      ]
+    },
+    {
+      "file": "articles/help-a-child-give-back-a-borrowed-pencil.html",
+      "url": "https://thomasweek.top/articles/help-a-child-give-back-a-borrowed-pencil.html",
+      "title": "笔借来用完了，孩子会怎么把它交还给同伴？",
+      "description": "准备两支颜色不同的笔，分别放在家长和孩子手边。一起画一张小图，请孩子先说想借哪支、要用来做什么。画完后先把画放到一旁，再问他借来的笔应该交给谁，留一点时间让他自己确认。",
+      "category": "幼小衔接",
+      "tags": [
+        "托马斯学习馆",
+        "幼小衔接",
+        "入学准备",
+        "王家湾"
+      ],
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "subjects": [
+        "preschool"
+      ]
+    },
+    {
       "file": "articles/20261229-dy-parent-note.html",
       "url": "https://thomasweek.top/articles/20261229-dy-parent-note.html",
       "title": "同一本绘本再读一遍",
